@@ -16,4 +16,4 @@ RUN apt update && \
 
 RUN rm -f /tmp/$OVFTOOL_FILENAME
 
-ENTRYPOINT ["/root/ovftool"]
+ENTRYPOINT ["/root/ovftool/ovftool"]
